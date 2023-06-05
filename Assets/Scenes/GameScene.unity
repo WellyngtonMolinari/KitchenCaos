@@ -879,6 +879,18 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 67349604258486961, guid: fe897d30b06448d4a892df598ae7c3b9,
+        type: 3}
+      propertyPath: tomatoPrefab
+      value: 
+      objectReference: {fileID: 5938617707576571962, guid: b4d121435206faa4e928df1c49d2fbdf,
+        type: 3}
+    - target: {fileID: 67349604258486961, guid: fe897d30b06448d4a892df598ae7c3b9,
+        type: 3}
+      propertyPath: kitchenObjectSO
+      value: 
+      objectReference: {fileID: 11400000, guid: 4e55ff0e75f8cae488cd5bde59c02f33,
+        type: 2}
     - target: {fileID: 5090276616481980676, guid: fe897d30b06448d4a892df598ae7c3b9,
         type: 3}
       propertyPath: m_RootOrder
