@@ -9,6 +9,31 @@ public class ClearCounter : BaseCounter
 
     public override void Interact(Player player)
     {
-
+        if (!HasKitchenObject())
+        {
+            // There's no kitchen object here
+            if (player.HasKitchenObject())
+            {
+                // Player is carrying something
+                player.GetKitchenObject().SetKitchenObjectParent(this);
+            } 
+            else
+            {
+                // Player not carrying anything
+            }
+        }
+        else
+        {
+            // There's a kitchen object here
+            if(player.HasKitchenObject())
+            {
+                // player is carrying something
+            } 
+            else
+            {
+                // Player is not carrying anything
+                GetKitchenObject().SetKitchenObjectParent(player);
+            }
+        }
     }
 }
