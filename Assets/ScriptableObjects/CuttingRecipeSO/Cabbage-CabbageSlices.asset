@@ -12,5 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c0ba8ad63b8385443958d8ce854fdc90, type: 3}
   m_Name: Cabbage-CabbageSlices
   m_EditorClassIdentifier: 
-  input: {fileID: 11400000, guid: 215bfc17c9d025a4085dbe2773a2c265, type: 2}
-  output: {fileID: 11400000, guid: 829e8c057ff838c4d8fbf51f5db9ba9d, type: 2}
+  input: {fileID: 11400000, guid: 65c72c67b415d1d4dab31a847f9f590a, type: 2}
+  output: {fileID: 11400000, guid: 4e7c9be43de6db149bf17cb10c726223, type: 2}
+  cuttingProgressMax: 5

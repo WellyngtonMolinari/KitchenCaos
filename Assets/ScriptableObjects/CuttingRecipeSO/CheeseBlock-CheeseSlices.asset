@@ -12,5 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c0ba8ad63b8385443958d8ce854fdc90, type: 3}
   m_Name: CheeseBlock-CheeseSlices
   m_EditorClassIdentifier: 
-  input: {fileID: 11400000, guid: 215bfc17c9d025a4085dbe2773a2c265, type: 2}
-  output: {fileID: 11400000, guid: 829e8c057ff838c4d8fbf51f5db9ba9d, type: 2}
+  input: {fileID: 11400000, guid: 4e55ff0e75f8cae488cd5bde59c02f33, type: 2}
+  output: {fileID: 11400000, guid: d2c38a476c8dea14c97da686c798770c, type: 2}
+  cuttingProgressMax: 3
