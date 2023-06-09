@@ -105,6 +105,7 @@ GameObject:
   - component: {fileID: 6023740143232707415}
   - component: {fileID: 6782249508428670968}
   - component: {fileID: 6955637926907822915}
+  - component: {fileID: 2080972558004186315}
   m_Layer: 5
   m_Name: ProgressBarUI
   m_TagString: Untagged
@@ -209,6 +210,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   cuttingCounter: {fileID: 3323305064241857245}
   barImage: {fileID: 5135772586820186924}
+--- !u!114 &2080972558004186315
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4693155873861247192}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e63433e111cc9dc45bff9eacc20d44f2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  mode: 1
 --- !u!1 &7602024923004285727
 GameObject:
   m_ObjectHideFlags: 0
