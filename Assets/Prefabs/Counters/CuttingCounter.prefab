@@ -249,7 +249,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   counterTopPoint: {fileID: 2714034056864006277}
-  cutKitchenObjectSO: {fileID: 11400000, guid: 829e8c057ff838c4d8fbf51f5db9ba9d, type: 2}
+  cuttingRecipeSOarray:
+  - {fileID: 11400000, guid: e009fc0d5b97c1743b3a77575405e738, type: 2}
+  - {fileID: 11400000, guid: 0e43055dde3c2694fbd2faf3420607c1, type: 2}
+  - {fileID: 11400000, guid: 1d86cd24881d6a141bbfdaa8aa88deff, type: 2}
 --- !u!4 &2205779616394397951 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4183811989172147346, guid: 5a32692ea81e4b44c9c37eabe6d87e69,
