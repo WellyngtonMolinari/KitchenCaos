@@ -345,6 +345,8 @@ MonoBehaviour:
   counterTopPoint: {fileID: 8324315048281018651}
   fryingRecipeSOArray:
   - {fileID: 11400000, guid: 41eb2dd16ef380d4babbdca0b3412273, type: 2}
+  BurningRecipeSOArray:
+  - {fileID: 11400000, guid: 16cd811b16b66314481f56496ea92eb6, type: 2}
 --- !u!4 &8324315048281018651 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 88186956398009576, guid: 5a32692ea81e4b44c9c37eabe6d87e69,
