@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 5938617707576571962}
   - component: {fileID: -1369261176248990961}
   m_Layer: 0
-  m_Name: CabbageSlices
+  m_Name: CabbageSliced
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

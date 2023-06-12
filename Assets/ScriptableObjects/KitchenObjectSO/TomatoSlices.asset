@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e434e1158183d7042b90bff6595309ea, type: 3}
   m_Name: TomatoSlices
   m_EditorClassIdentifier: 
-  prefab: {fileID: 5938617707576571962, guid: 3b9e187c8f2fea54992465688c180d8e, type: 3}
+  prefab: {fileID: 5938617707576571962, guid: 2d5c3795cc0339c44b1c2f53f8bdca78, type: 3}
   sprite: {fileID: 21300000, guid: c9f08c3c1ae2a364aaeaa3712540b1d4, type: 3}
   objectName: Tomato Slices
