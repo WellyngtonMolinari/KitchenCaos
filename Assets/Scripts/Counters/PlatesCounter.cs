@@ -27,7 +27,6 @@ public class PlatesCounter : BaseCounter
                 platesSpawnedAmount++;
 
                 OnPlateSpawned?.Invoke(this, EventArgs.Empty);
-                Debug.Log("Spawned");
             }
         }
     }
